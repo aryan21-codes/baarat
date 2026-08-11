@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Wedding Music Player</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Yatra+One&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-container">
+        <!-- We use the absolute path of the generated background image -->
+        <img src="C:/Users/ultra/.gemini/antigravity-ide/brain/74f55abe-d2bc-437b-8ff4-45e4c262d456/wedding_background_1786476213411.png" alt="Wedding Background" class="bg-image">
+    </div>
+
+    <!-- Top Navigation Bar -->
+    <nav class="top-nav">
+        <div class="nav-left">
+            <span id="clock">12:00 am</span>
+        </div>
+        <div class="nav-center">
+            <span class="online-indicator"></span>
+            <span class="online-count">108 online</span>
+        </div>
+        <div class="nav-right">
+            <a href="#" class="social-link"><i class="fa-brands fa-spotify"></i> Spotify</a>
+            <a href="#" class="social-link"><i class="fa-brands fa-youtube"></i> YT Music</a>
+        </div>
+    </nav>
+
+    <!-- Center Title -->
+    <div class="center-title">
+        <h1 class="hindi-title">शुभ विवाह</h1>
+        <h2 class="english-title">Wedding Player</h2>
+    </div>
+
+    <!-- Music Player Widget -->
+    <div class="player-container">
+        <div class="player-content">
+            <div class="album-art">
+                <img src="C:/Users/ultra/.gemini/antigravity-ide/brain/74f55abe-d2bc-437b-8ff4-45e4c262d456/wedding_album_art_1786476261511.png" alt="Album Art">
+            </div>
+            
+            <div class="song-info">
+                <h3 class="song-title">Din Shagna Da</h3>
+                <p class="song-artist">Jasleen Royal</p>
+                
+                <div class="progress-container">
+                    <span id="current-time">0:00</span>
+                    <div class="progress-bar-wrapper" id="progress-area">
+                        <div class="progress-bar" id="progress-bar"></div>
+                    </div>
+                    <span id="duration">3:45</span>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button class="control-btn" id="prev-btn"><i class="fa-solid fa-backward-step"></i></button>
+                <button class="control-btn play-btn" id="play-pause-btn"><i class="fa-solid fa-play" id="play-icon"></i></button>
+                <button class="control-btn" id="next-btn"><i class="fa-solid fa-forward-step"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -39,6 +39,3 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
-
-# Ignore downloaded music files (avoids uploading large/copyrighted files to GitHub)
-public/audio/*.mp3

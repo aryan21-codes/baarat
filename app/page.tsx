@@ -57,6 +57,60 @@ const LOCAL_PLAYLIST = [
     artist: "Salaam-E-Ishq",
     src: "/audio/Tainu Leke (From _Salaam-E-Ishq_)_spotdown.org.mp3",
     cover: "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b1/6a/cc/b16accb9-8890-a3ad-6206-add2f69dfee8/8902894602082_cover.jpg/600x600bb.jpg"
+  },
+  {
+    title: "Amplifier",
+    artist: "Imran Khan",
+    src: "/audio/Amplifier_spotdown.org.mp3",
+    cover: "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2e/b5/66/2eb5667f-8777-e770-cf06-7de2c0585dd3/196871086158.jpg/600x600bb.jpg"
+  },
+  {
+    title: "Dilli Se Hu Bc",
+    artist: "Unknown",
+    src: "/audio/Dilli Se Hu Bc_spotdown.org.mp3",
+    cover: "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/df/7a/a8/df7aa86f-b39c-1502-b129-3dc98ca15704/8902894690607_cover.jpg/600x600bb.jpg"
+  },
+  {
+    title: "Gud Naal Ishq Mitha",
+    artist: "Bally Sagoo",
+    src: "/audio/Gud Naal Ishq Mitha_spotdown.org.mp3",
+    cover: "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/46/58/97/465897ed-fe10-e218-4cac-02c69ca36ad0/191773207717.jpg/600x600bb.jpg"
+  },
+  {
+    title: "Hook Raja Ji",
+    artist: "Unknown",
+    src: "/audio/Hook Raja Ji_spotdown.org.mp3",
+    cover: "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d9/aa/b4/d9aab481-1333-7f89-8be6-0b9261db4e07/849486012813_cover.jpg/600x600bb.jpg"
+  },
+  {
+    title: "Kudmayi",
+    artist: "Unknown",
+    src: "/audio/Kudmayi_spotdown.org.mp3",
+    cover: "https://is1-ssl.mzstatic.com/image/thumb/Music18/v4/1c/19/79/1c197964-2718-ed49-f31a-13fc71739f95/8902894836487_cover.jpg/600x600bb.jpg"
+  },
+  {
+    title: "Lak 28 Kudi Da",
+    artist: "Diljit Dosanjh",
+    src: "/audio/Lak 28 Kudi Da_spotdown.org.mp3",
+    cover: "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b4/35/9e/b4359e91-98fe-5110-3042-9e1dc422cd95/0784027232391.jpg/600x600bb.jpg"
+  },
+  {
+    title: "Patiala Peg",
+    artist: "Diljit Dosanjh",
+    src: "/audio/Patiala Peg_spotdown.org.mp3",
+    cover: "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bd/25/9a/bd259a04-aee2-9b60-0631-a7de4e3cfa4a/8902894358989_cover.jpg/600x600bb.jpg"
+  },
+  {
+    title: "Patola",
+    artist: "Guru Randhawa",
+    src: "/audio/Patola (From _Blackmail_)_spotdown.org.mp3",
+    cover: "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1a/5f/48/1a5f4834-59b0-c7c8-d8fd-995b1c5e5e60/8902894694032_cover.jpg/600x600bb.jpg"
+  },
+  {
+    title: "Saj Ke Sawar Ke",
+    artist: "Unknown",
+    src: "/audio/Saj Ke Sawar Ke_spotdown.org.mp3",
+    cover: "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b1/6a/cc/b16accb9-8890-a3ad-6206-add2f69dfee8/8902894602082_cover.jpg/600x600bb.jpg"
   }
 ];
 
